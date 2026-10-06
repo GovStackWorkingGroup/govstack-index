@@ -1,0 +1,81 @@
+---
+govstack:
+  wg:
+    - id: cfid
+      name: Cross-Functional Identity (CFID) Working Group
+      url: https://govstack.global/working-groups/cross-functional-id-infrastructure/
+      calendar: https://collab.govstack.global/remote.php/dav/public-calendars/dCF83jfXFXADnrQ6?export
+      charter:
+      status: active
+    - id: information-mediator
+      name: Information Mediator
+      url: https://govstack.global/working-groups/information-mediator-workflow/
+      calendar: https://collab.govstack.global/remote.php/dav/public-calendars/yioLLQo7exkWyHfc?export
+      charter:
+      status: active
+    - id: workflow
+      name: Workflow
+      url: https://govstack.global/working-groups/information-mediator-workflow/
+      calendar: https://collab.govstack.global/remote.php/dav/public-calendars/yioLLQo7exkWyHfc?export
+      charter:
+      status: active
+    - id: implementation-playbook
+      name: Implementation Playbook
+      url: https://govstack.global/working-groups/implementation-playbook/
+      calendar: https://collab.govstack.global/remote.php/dav/public-calendars/LrSsbn9MgoecAzD3?export
+      charter:
+      status: inactive
+    - id: registries-registration
+      name: Digital Registries and Registration
+      url: https://govstack.global/working-groups/digital-registries-registration/
+      calendar: https://collab.govstack.global/remote.php/dav/public-calendars/EMtJRSw6ddEEcgYm?export
+      charter:
+      status: active
+    - id: payments
+      name: Payments
+      url: https://govstack.global/working-groups/payments/
+      calendar: https://collab.govstack.global/remote.php/dav/public-calendars/KDWXM4XeNp9opLsp?export
+      charter:
+      status: active
+    - id: fms
+      name: File Management System (FMS)
+      url: https://govstack.global/working-groups/file-management/
+      calendar: https://collab.govstack.global/remote.php/dav/public-calendars/XpJys3pR5qrSzPy6?export
+      charter:
+      status: active
+    - id: architecture
+      name: Architecture
+      url: https://govstack.global/working-groups/architecture/
+      calendar: https://collab.govstack.global/remote.php/dav/public-calendars/oW2KS7oEiq7g8R2b?export
+      charter:
+      status: active
+    - id: cloud
+      name: Cloud Infrastructure
+      url:
+      calendar:
+      charter:
+      status: inactive
+    - id: emarketplace
+      name: eMarketplace
+      url:
+      calendar:
+      charter:
+      status: inactive
+    - id: gis
+      name: GIS
+      url:
+      calendar:
+      charter:
+      status: inactive
+    - id: messaging
+      name: Messaging
+      url:
+      calendar:
+      charter:
+      status: inactive
+    - id: scheduler
+      name: Scheduler
+      url:
+      calendar:
+      charter:
+      status: inactive

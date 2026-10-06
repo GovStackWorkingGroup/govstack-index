@@ -1,0 +1,18 @@
+---
+govstack:
+  team:
+    - id: technical-committee
+      name: Technical Committee
+      url:
+      calendar:
+      status: active
+    - id: governance-committee
+      name: Governance Committee
+      url:
+      calendar:
+      status: active
+    - id: editorial-committee
+      name: Editorial Committee
+      url:
+      calendar:
+      status: active

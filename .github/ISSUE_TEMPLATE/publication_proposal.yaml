@@ -1,0 +1,85 @@
+name: Publication Proposal
+description: Propose a new GovStack publication
+title: "[Proposal] <proposed name>"
+labels: ["proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to propose a new GovStack publication. The Technical Committee reviews the
+        proposal, decides, and records its decision in `records/proposals/`. The labels on this
+        issue show its status: `under-review`, then `approved` or `declined`. The complete process is in the GovStack Process, chapter
+        *Publication Tracks*, section *Proposals*.
+  - type: checkboxes
+    id: opening
+    attributes:
+      label: Before you submit
+      options:
+        - label: I have checked the [open proposals](../issues?q=label%3Aproposal) and this one is not a duplicate
+          required: true
+        - label: I agree to follow the [GovStack Code of Conduct](https://govstack.global/coc)
+          required: true
+  - type: dropdown
+    id: publication-type
+    attributes:
+      label: Publication type
+      options:
+        - Reference Architecture
+        - Building Block
+        - Cross-Functional Requirements
+        - Guide
+        - Terminology
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Proposed name
+      description: The name of the publication.
+      placeholder: Wallet
+    validations:
+      required: true
+  - type: input
+    id: urn
+    attributes:
+      label: Identifier
+      description: The identifier you suggest. See the GovStack Process, chapter *GovStack Namespaces*.
+      placeholder: govstack:spec:bb:wallet
+    validations:
+      required: true
+  - type: input
+    id: owner-group
+    attributes:
+      label: Owner group
+      description: The Working Group or team that will own the publication.
+      placeholder: govstack:wg:cfid
+    validations:
+      required: true
+  - type: textarea
+    id: requestors
+    attributes:
+      label: Requestors
+      description: One per line. Name, email, affiliation.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Publication description
+      description: The context, the justification, or the problem this publication solves.
+    validations:
+      required: true
+  - type: textarea
+    id: solutions
+    attributes:
+      label: Existing solutions on the market (recommended)
+      description: One per line. Name and URL.
+  - type: textarea
+    id: standards
+    attributes:
+      label: Known related standards (optional)
+      description: One per line. Name and URL.
+  - type: textarea
+    id: other
+    attributes:
+      label: Other information (optional)

@@ -1,0 +1,17 @@
+# Labels of the govstack-registry repository. Kept in sync with GitHub by .github/workflows/labels.yml.
+# See the GovStack Process, chapter Publication Tracks, section Proposals.
+- name: proposal
+  color: "0e8a16"
+  description: A proposal for a new GovStack publication
+- name: draft
+  color: "c5def5"
+  description: The proposal is still being written and is not ready for review
+- name: under-review
+  color: "fbca04"
+  description: The Technical Committee is reviewing the proposal
+- name: approved
+  color: "0052cc"
+  description: The Technical Committee approved the proposal. Its decision is in records/proposals/
+- name: declined
+  color: "b60205"
+  description: The Technical Committee declined the proposal. Its decision is in records/proposals/
