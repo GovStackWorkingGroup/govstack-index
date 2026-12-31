@@ -1,7 +1,7 @@
 ---
 # Person records. Written by the compiler on release, from each publication's authors.yml.
 # Do not edit by hand, except for corrections and removals made by the Technical Committee.
-# See govstack-process, chapter GovStack Registry.
+# See govstack-process, chapter GovStack Index.
 #
 # A removed record keeps only its id, with status: removed.
 #

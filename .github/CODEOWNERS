@@ -1,5 +1,5 @@
-# Each folder or file of the GovStack Registry is approved by the team that owns the decision.
-# See the GovStack Process, chapter GovStack Registry.
+# Each folder or file of the GovStack Index is approved by the team that owns the decision.
+# See the GovStack Process, chapter GovStack Index.
 /working_groups.yml           @GovStackWorkingGroup/technical-committee
 /teams.yml                    @GovStackWorkingGroup/technical-committee
 /charters/                    @GovStackWorkingGroup/technical-committee

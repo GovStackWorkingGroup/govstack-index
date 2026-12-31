@@ -1,13 +1,14 @@
-# GovStack Registry
+# GovStack Index
 
-The GovStack Registry records the identifiers GovStack has issued and the decisions taken about its
-publications. The content of each publication stays in its own repository. The registry only says
+The GovStack Index holds the identifiers GovStack has issued and the decisions taken about its
+publications. The content of each publication stays in its own repository. The GovStack Index only says
 what exists, who owns it, and what was decided.
 
-The rules for this registry are in the **GovStack Process**
+The rules for the GovStack Index are in the **GovStack Process**
 ([published](https://specs.govstack.global/meta-specification),
 [repository](https://github.com/govStackWorkingGroup/meta-specification)), chapters *GovStack
-Registry*, *GovStack Namespaces*, *Publication Tracks* and *Compiling Publications*.
+Index*, *GovStack Namespaces* and *Publication Tracks*. How the compiler
+writes to it is in the **GovStack Specification Framework**, chapter *Compiling Publications*.
 
 ## Contents
 
