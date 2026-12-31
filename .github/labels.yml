@@ -1,4 +1,4 @@
-# Labels of the govstack-registry repository. Kept in sync with GitHub by .github/workflows/labels.yml.
+# Labels of the govstack-index repository. Kept in sync with GitHub by .github/workflows/labels.yml.
 # See the GovStack Process, chapter Publication Tracks, section Proposals.
 - name: proposal
   color: "0e8a16"
